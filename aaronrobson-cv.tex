@@ -7,8 +7,6 @@
 \usepackage[hyphens]{url}
 \usepackage[colorlinks=false]{hyperref}
 
-\usepackage{graphicx}
-
 \newcommand{\CV}{Curriculum Vit\ae}
 
 \newcommand{\CSharp}{C\texttt{\#}}
@@ -46,50 +44,49 @@
 \begin{document}
 \begin{resume}
 
-\section{Personal Statement}
-I do my utmost to keep up with developments in the field,
-new techniques, libraries and languages;
-in order to make better informed technical decisions.
-To keep on top of open issues I log them with detailed reproduction steps,
-so that myself and my colleagues can hit the ground running in resolving them.
+\section{Technologies}
+Proficient:
+Python,
+{\CSharp},
+Docker,
+Docker Compose,
+React (Javascript),
+HTML,
+CSS,
+Java,
+PL/SQL,
+Delphi Pascal.
+\\
+Experimented:
+Haskell,
+OCaml,
+Scheme Lisp,
+Prolog,
+Forth.
 
-My professional programming experience is primarily in
-Python and {\CSharp}.
-I have used Python and Haskell heavily outside of work and
-I have experimented with Scheme Lisp and Prolog.
-I have worked on several personal projects including an implementation of
-John Conway's Game of Life and a numeric base converter.
+% See my github for personal projects for instance John Conway's Game of Life.
 
-As much as I enjoy programming I am a social person who enjoys catching up with
-my colleagues over a meal out.
-Outside of work I like going on cruises and cycling holidays.
-
-\section{Professional Development}
-I have earned a Professional Scrum Developer I certificate with supporting
-training with Donis Marshall
-(\href{https://www.scrum.org/donis-marshall}{scrum.org/donis-marshall}), see
-\href{https://www.scrum.org/user/282980}{scrum.org/user/282980} and appendix.
-
-Attended the SDD 2017 conference and
-DDD (Developer Developer Developer!) East Anglia.
+\section{Training}
+Professional Scrum Developer I: \href{https://www.scrum.org/user/282980}{scrum.org/user/282980}.
 
 \section{Employment}
 
-\employer{Citrix Systems}
+\employer{Citrix Systems later Cloud Software Group}
 \title{Software Engineer}
 \dates{2018--Present} % 17th September 2018
 \location{Cambridge Science Park}
 \begin{position}
-The role was initially to the support of the UI Control Plane
-of the virtual server platform known as xenserver admin.
-The {\CSharp} code is available online here:
-\href{https://github.com/xenserver/xenadmin}{github.com/xenserver/xenadmin}
+Development of the {\CSharp} UI Control Plane of the XenServer hypervisor.
+Support of {\CSharp} Cloud services in Azure.
 
-Soon after joining I was brought into a new team to work on the Citrix Connector Appliance.
-I increased my responsibilities there to become the Scrum Master and received SAFe training and as the OSS (Open Source Steward) for the team
-and was been promoted to SW Engineer 2.
-We use Python, Go, Docker and buildroot and general Linux development primarily.
-I am the maintainer of the local web interface for configuring the Appliance learning React development and selenium testing.
+Development of customer hosted VM with docker microservices,
+used to connect customer's systems of record to the cloud and their remote workforces.
+Automated testing when hosted on-prem in XenServer, AWS and ESXi or on Azure, AWS and GCP.
+Writen in Python, Go, Docker and with linux buildroot.
+I took on increased responsibilities, becoming the Scrum Master with SAFe training and act as the Open Source Steward of the team.
+Promoted to SW Engineer 2 and then to IC3 - Senior Cloud Development Engineer with architectural responsbilities.
+Primary maintainer of the local web interface for configuring the Appliance, with a React javascript frontend and a go backend and selenium testing I pushed for.
+Interviewing new hires and onboarding them to the team.
 \end{position}
 
 \employer{Wheatley Solutions Ltd.}
@@ -97,57 +94,32 @@ I am the maintainer of the local web interface for configuring the Appliance lea
 \dates{2016--2018} % October 2016 to 14th September 2018.
 \location{Bacton, Suffolk}
 \begin{position}
-Working with Delphi, {\CSharp} and Oracle PL/SQL database projects.
-Assisted members of QA in producing test data generation scripts in Python
-for the purpose of automated testing.
-
-I feel it is important to push for process improvements,
-I have been included in a steering group for the Jenkins build server and
-as part of work on continuous deployment
-I have been tasked with automating the process of packaging releases and
-writing release notes.
+Working with Delphi, {\CSharp} and Oracle PL/SQL database projects to support domestic energy providers.
+I helped the DBAs with migration script work and assisted members of QA in producing test data generation scripts in Python
+for automated testing.
+Worked with Jenkins and pushing for process improvements in CI/CD.
 \end{position}
 
 \employer{Digi Europe Ltd.}
 \title{Software Engineer}
-\dates{2010--2016} % September 2010 onwards.
+\dates{2010--2016} % September 2010 to September 2016.
 \location{Haverhill, Suffolk}
 \begin{position}
-Developing and maintaining current software whilst building bespoke solutions
-for weighing and labelling machines.
-
-The position included controlling and collection of running information from
-in-house (and partner's) machinery via APIs from
-client applications and services.
-I developed a simple Android application in Java to select products on the
-in house machines for demonstration purposes.
-
-Vast experience of meeting customers to discuss future development projects and
-visiting customer's sites for software maintenance.
-
-I have developed some in-house utilities to improve my own work-flow and
-to help the development team,
-these include a log file analyser written in Python and
-a label format converter from a legacy third party binary format to
-a new XML representation written in Haskell and
-designed to be compatible with the newer revision of the flagship product
-as an upgrade path for customers.
+Delphi GUI app for weighing and labelling machines in the food production industry.
+Collaborated with customers building solutions for their particular needs,
+visiting customer's sites to confirm requirements and support rollout.
+Remote control and collection of running information from industrial machinary via APIs.
 \end{position}
 
 \section{Education}
 
 \employer{University of Lincoln}
-\title{Software Engineering B.Sc.} % 2:2 grade
+\title{BSc Software Engineering} % 2:2 grade
 \dates{2007--2010}
 \location{Lincolnshire}
 \begin{position}
-During my time at University I had the opportunity within a team to build
-a web based holiday booking system.
-I also built a blog based on the principles of CRUD.
-
-In the Mobile and Distributed Computing unit I learnt a lot by the challenge of
-developing a {\CSharp} chat program.
-% It had users and rooms which could be renamed.
+Web based holiday booking system team project and a blog CRUD app.
+Server/client {\CSharp} chat program in the Mobile and Distributed Computing unit.
 \end{position}
 
 \employer{Hills Road Sixth Form College}
@@ -155,8 +127,8 @@ developing a {\CSharp} chat program.
 \dates{2005--2007}
 \location{Cambridge}
 \begin{position}
-A-Levels in Computing, Maths and Chemistry (grades B, C and D respectively). \\
-AS-Levels in Physics and Critical Thinking.
+A-levels in Computing, Maths and Chemistry \\ % (grades B, C and D respectively). \\
+AS-levels in Physics and Critical Thinking.
 
 \begin{comment}
 \begin{tabular}{ l r r }
@@ -174,8 +146,9 @@ AS-Levels in Physics and Critical Thinking.
 \dates{2002--2005}
 \location{Ely, Cambs}
 \begin{position}
-Nine GCSEs grade C and above,
-including an A* in Maths and an A in both Science and English.
+A* in Maths,
+A in Science and English,
+in total 9 GCSEs with grades C and above.
 
 \begin{comment}
 \begin{tabular}{ l r r }
@@ -193,6 +166,7 @@ including an A* in Maths and an A in both Science and English.
 \end{comment}
 \end{position}
 
+\begin{comment}
 \section{Technical \\ Reading}
 Books I have enjoyed reading: \\
 Brain of the Firm,
@@ -210,10 +184,7 @@ Slack,
 The Design of Everyday Things,
 % Programming Pearls,
 Paul Graham and Dijkstra's essays.
-
-\section{Appendix}
-\includegraphics[width=0.45\textwidth]{proof/PSDI.PDF}
-\includegraphics[width=0.45\textwidth]{proof/50226508_1920.pdf}
+\end{comment}
 
 \end{resume}
 
